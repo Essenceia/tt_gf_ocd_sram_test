@@ -87,6 +87,8 @@
 
 	"PDN_CFG": "dir::pdn_cfg.tcl",
   
+	"//": "Use GDS to write LEF and not DEF, causes issues otherwise", 
+	"MAGIC_LEF_WRITE_USE_GDS": "True", 
 	"//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
   "//": "!!! DO NOT CHANGE ANYTHING BELOW THIS POINT !!!",
   "//": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
